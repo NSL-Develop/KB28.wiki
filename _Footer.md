@@ -1,1 +1,1 @@
-[NSL-Develop](https://github.com/NSL-Develop)© Copyright, all rights reserved.
+[NSL-Develop©](https://github.com/NSL-Develop) Copyright, all rights reserved.
